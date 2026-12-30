@@ -298,7 +298,7 @@ export const portfolioConfig = {
       links: [
         {
           label: 'Live Demo',
-          url: 'https://login-page-mu-blue.vercel.app',
+          url: 'https://login-page-rose-nu.vercel.app/',
           type: 'live',
         },
         {
